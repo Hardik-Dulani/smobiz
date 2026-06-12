@@ -1,0 +1,73 @@
+export const themes = {
+  light: {
+    name: "Light",
+    primary: "#059669",
+    secondary: "#dbe7e1",
+    card: "#f8fafc",
+    text: "#111827",
+    muted: "#6b7280",
+    border: "#d1d5db",
+    inputBg: "#ffffff",
+    buttonText: "#ffffff",
+  },
+
+  ocean: {
+    name: "Ocean Blue",
+    primary: "#2563eb",
+    secondary: "#dbeafe",
+    card: "#eff6ff",
+    text: "#0f172a",
+    muted: "#475569",
+    border: "#93c5fd",
+    inputBg: "#ffffff",
+    buttonText: "#ffffff",
+  },
+
+  emerald: {
+    name: "Emerald Green",
+    primary: "#059669",
+    secondary: "#d1fae5",
+    card: "#ecfdf5",
+    text: "#064e3b",
+    muted: "#047857",
+    border: "#6ee7b7",
+    inputBg: "#ffffff",
+    buttonText: "#ffffff",
+  },
+
+  midnight: {
+    name: "Midnight",
+    primary: "#6366f1",
+    secondary: "#020617",
+    card: "#0f172a",
+    text: "#f8fafc",
+    muted: "#94a3b8",
+    border: "#1e293b",
+    inputBg: "#111827",
+    buttonText: "#ffffff",
+  },
+
+  sunsetBistro: {
+    name: "Sunset Bistro",
+    primary: "#f59e0b",
+    secondary: "#fff7ed",
+    card: "#fffbeb",
+    text: "#78350f",
+    muted: "#b45309",
+    border: "#fcd34d",
+    inputBg: "#ffffff",
+    buttonText: "#ffffff",
+  },
+
+  crimsonNight: {
+    name: "Crimson Night",
+    primary: "#dc2626",
+    secondary: "#0f0f0f",
+    card: "#1a1a1a",
+    text: "#f3f4f6",
+    muted: "#9ca3af",
+    border: "#3f3f46",
+    inputBg: "#27272a",
+    buttonText: "#ffffff",
+  },
+};

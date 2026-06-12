@@ -1,0 +1,20 @@
+future
+(when login exists)
+useEffect(() => {
+  loadTheme();
+}, []);
+
+const loadTheme = async () => {
+  const themeData = await getTheme(user.id);
+
+  localStorage.setItem(
+    "app-theme",
+    themeData.theme
+  );
+
+  setSelectedTheme(themeData.theme);
+
+  window.dispatchEvent(
+    new Event("theme-changed")
+  );
+};
